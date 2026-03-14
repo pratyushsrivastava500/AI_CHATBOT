@@ -138,7 +138,3 @@ if user_input:
     except Exception as e:
         st.error(f"❌ Groq API error: {e}")
 
-# ── 9. Footer ────────────────────────────────────────────────
-st.divider()
-num_turns = len(st.session_state.messages) // 2
-st.caption(f"Conversation turns: {num_turns}  •  Model: `{model}`")
